@@ -12,6 +12,11 @@ import json
 import random
 from plyfile import PlyData, PlyElement
 import sys
+
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
 sys.path.append("..")
 from agent import BaseAgent
 from pointnet2_ops.pointnet2_modules import PointnetFPModule, PointnetSAModule

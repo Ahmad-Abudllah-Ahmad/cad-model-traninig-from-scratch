@@ -5,6 +5,11 @@ language and generates 3D CAD models in real time using the DeepCAD
 pretrained Transformer autoencoder.
 """
 import os
+
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
 os.environ["KMP_DUPLICATE_LIB_OK"] = "TRUE"  # must be before any native lib
 
 import patch_cuda  # patches CUDA / NumPy / OpenMP

@@ -10,6 +10,11 @@ import os
 import h5py
 from cadlib.macro import EOS_IDX
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 
 def main():
     # create experiment cfg containing all hyperparameters
